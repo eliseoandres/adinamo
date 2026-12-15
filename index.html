@@ -3,58 +3,152 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Industrial Demo | Ingeniería y mantenimiento</title>
-<meta name="description" content="Ingeniería, proyectos y mantenimiento industrial.">
+<title>ADINAMO | Servicios para la Industria · San Fernando</title>
+<meta name="description" content="Facility Management, Utilities y Provisión de personal para plantas industriales y laboratorios farmacéuticos. Más de 20 años de trayectoria.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/glightbox/3.3.0/css/glightbox.min.css">
 <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
 <header class="barra">
-  <a class="logo" href="#inicio">INDUSTRIAL<span>DEMO</span></a>
-  <nav>
+  <a class="logo" href="#inicio">ADINAMO</a>
+  <button id="menu" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">☰</button>
+  <nav id="nav">
+    <a href="#frentes">Frentes</a>
     <a href="#servicios">Servicios</a>
-    <a href="#galeria">Galería</a>
-    <a href="#contacto">Contacto</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#nosotros">Nosotros</a>
+    <a class="cta" href="#contacto">Contacto</a>
   </nav>
 </header>
-<div class="franja"></div>
 
 <main>
+  <!-- ATENCIÓN -->
   <section class="hero" id="inicio">
-    <p class="entrada e1">Ingeniería · Proyectos · Mantenimiento</p>
-    <h1 class="entrada e2">Soluciones industriales<br>que funcionan.</h1>
-    <p class="entrada e3 bajada">Diseño, puesta en marcha y mantenimiento de instalaciones con foco en seguridad, calidad y cumplimiento de plazos.</p>
-    <a class="boton entrada e4" href="#contacto">Solicitar presupuesto</a>
+    <div class="hero-txt">
+      <p class="eyebrow entrada e1">Servicios para la Industria</p>
+      <h1 class="entrada e2">Soluciones integrales <span>para la industria</span></h1>
+      <p class="bajada entrada e3">Confiabilidad, eficiencia y continuidad para sus operaciones.</p>
+      <div class="botones entrada e4">
+        <a class="btn" data-wa href="https://wa.me/5491141681152">Pedir presupuesto</a>
+        <a class="btn sec" href="#frentes">Ver los 3 frentes</a>
+      </div>
+      <p class="confianza entrada e4">+20 años · Empresa familiar · Laboratorios farmacéuticos y plantas industriales</p>
+    </div>
+    <div class="hero-foto entrada e3">
+      <img src="img/hero.jpg" alt="Técnico de ADINAMO con casco y ropa de trabajo en una planta industrial" width="500" height="750">
+    </div>
   </section>
+  <div class="banda"><span>Facility Management</span><span>Utilities</span><span>Provisión de personal</span></div>
 
-  <section id="servicios" class="seccion">
-    <h2 class="aparece">Servicios</h2>
-    <div class="tarjetas">
-      <article class="tarjeta aparece"><h3>Proyectos</h3><p>Ingeniería básica y de detalle, planificación y gestión de obra.</p></article>
-      <article class="tarjeta aparece"><h3>Mantenimiento</h3><p>Planes preventivos y correctivos para equipos e instalaciones.</p></article>
-      <article class="tarjeta aparece"><h3>Puesta en marcha</h3><p>Pruebas, ajustes y documentación para operar con confianza.</p></article>
+  <!-- INTERÉS: problema + 3 frentes -->
+  <section class="seccion" id="frentes">
+    <h2 class="tit aparece">Cuando la planta se detiene, no hay margen</h2>
+    <p class="intro aparece">Por eso ordenamos nuestro trabajo en tres frentes, cada uno pensado para evitar un problema concreto de su operación.</p>
+    <div class="frentes">
+      <article class="frente aparece">
+        <div class="foto"><img src="img/frentes/facility.jpg" alt="Técnico revisando un motor industrial" loading="lazy"></div>
+        <div class="cuerpo">
+          <p class="dolor">Instalaciones que se deterioran y ponen en riesgo la seguridad.</p>
+          <h3>Facility Management</h3>
+          <p>Mantenimiento integral de edificios y plantas para garantizar la funcionalidad, seguridad y vida útil de sus instalaciones.</p>
+          <a class="enlace" data-frente="Facility Management" href="https://wa.me/5491141681152">Consultar por este frente →</a>
+        </div>
+      </article>
+      <article class="frente aparece">
+        <div class="foto"><img src="img/frentes/utilities.jpg" alt="Cañerías, válvulas y bomba de una planta" loading="lazy"></div>
+        <div class="cuerpo">
+          <p class="dolor">Energía, agua, vapor o aire comprimido que fallan sin aviso.</p>
+          <h3>Utilities</h3>
+          <p>Operación y control de servicios críticos: energía, agua, vapor y aire comprimido. Aseguramos eficiencia, disponibilidad y cumplimiento normativo.</p>
+          <a class="enlace" data-frente="Utilities" href="https://wa.me/5491141681152">Consultar por este frente →</a>
+        </div>
+      </article>
+      <article class="frente aparece">
+        <div class="foto"><img src="img/frentes/personal.jpg" alt="Dos técnicos con tablet revisando una instalación" loading="lazy"></div>
+        <div class="cuerpo">
+          <p class="dolor">Obras y proyectos que necesitan manos calificadas, ya.</p>
+          <h3>Provisión de personal</h3>
+          <p>Dotación de operarios especializados y técnicos calificados por obra o proyecto, adaptada a las necesidades de su operación.</p>
+          <a class="enlace" data-frente="Provisión de personal" href="https://wa.me/5491141681152">Consultar por este frente →</a>
+        </div>
+      </article>
     </div>
   </section>
 
-  <section id="galeria-seccion" class="seccion">
-    <h2 class="aparece" id="galeria-titulo">Galería de trabajos</h2>
+  <!-- DESEO: servicios + trayectoria -->
+  <section class="seccion claro" id="servicios">
+    <h2 class="tit aparece">Todo lo que hacemos</h2>
+    <ul class="servicios">
+      <li class="aparece"><b>01</b>Pintura</li>
+      <li class="aparece"><b>02</b>Automatismos</li>
+      <li class="aparece"><b>03</b>Iluminación</li>
+      <li class="aparece"><b>04</b>Electricidad industrial</li>
+      <li class="aparece"><b>05</b>Cartelería y muebles para eventos</li>
+      <li class="aparece"><b>06</b>Impermeabilización de terrazas</li>
+      <li class="aparece"><b>07</b>Parquización y espacios abiertos</li>
+      <li class="aparece"><b>08</b>Diseño y renderizado</li>
+      <li class="aparece"><b>09</b>Obra civil</li>
+    </ul>
+  </section>
+
+  <section class="seccion petroleo" id="nosotros">
+    <div class="dos">
+      <div class="aparece">
+        <h2 class="tit blanco">Quiénes somos</h2>
+        <p class="texto">Somos una empresa familiar con más de veinte años de trayectoria. Comenzamos en el mundo de la electricidad doméstica para luego orientarnos hacia la electrónica y el trabajo de mantenimiento en plantas industriales, principalmente en laboratorios farmacéuticos, ejerciendo nuestro rol desde las normas industriales de seguridad e higiene.</p>
+      </div>
+      <div class="cifras">
+        <div class="aparece"><strong><span data-contar="20">20</span>+</strong>años de trayectoria</div>
+        <div class="aparece"><strong><span data-contar="3">3</span></strong>frentes de trabajo</div>
+        <div class="aparece"><strong><span data-contar="9">9</span></strong>áreas de servicio</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion celeste" id="proyectos">
+    <h2 class="tit blanco aparece">Proyectos</h2>
     <div id="galeria" class="galeria"></div>
   </section>
 
-  <section id="contacto" class="seccion contacto aparece">
-    <h2>Contacto</h2>
-    <p>Contanos qué necesitás y te respondemos a la brevedad.</p>
-    <a class="boton" href="https://wa.me/5490000000000" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+  <!-- ACCIÓN -->
+  <section class="seccion oscuro" id="contacto">
+    <div class="dos">
+      <div class="aparece">
+        <h2 class="tit blanco">Hablemos de su operación</h2>
+        <p class="texto">Cuéntenos qué necesita y le respondemos por WhatsApp.</p>
+        <ul class="datos">
+          <li><b>WhatsApp / Tel.</b> <a href="https://wa.me/5491141681152">(+54) 11 4168 1152</a></li>
+          <li><b>Email</b> <a href="mailto:adinamoservicios@gmail.com">adinamoservicios@gmail.com</a><br><a href="mailto:roberto_fernandez77@yahoo.com.ar">roberto_fernandez77@yahoo.com.ar</a></li>
+          <li><b>Recursos Humanos</b> <a href="mailto:adinamo.rrhh@gmail.com">adinamo.rrhh@gmail.com</a></li>
+          <li><b>Instagram</b> <a href="https://instagram.com/adinamo.servicios" target="_blank" rel="noopener">@adinamo.servicios</a></li>
+          <li><b>Ubicación</b> San Fernando, Zona Norte, Buenos Aires</li>
+        </ul>
+      </div>
+      <form id="form" class="form aparece">
+        <label>Nombre<input name="nombre" required autocomplete="name"></label>
+        <label>Empresa (opcional)<input name="empresa" autocomplete="organization"></label>
+        <label>¿Qué necesita?
+          <select name="frente">
+            <option>Facility Management</option>
+            <option>Utilities</option>
+            <option>Provisión de personal</option>
+            <option>Otro servicio</option>
+          </select>
+        </label>
+        <label>Mensaje<textarea name="mensaje" rows="4" required></textarea></label>
+        <button class="btn" type="submit">Enviar por WhatsApp</button>
+      </form>
+    </div>
   </section>
 </main>
 
-<footer><div class="franja"></div><p>© 2026 Industrial Demo. Todos los derechos reservados.</p></footer>
+<footer><p>© 2026 ADINAMO · Servicios para la Industria · San Fernando, Buenos Aires</p></footer>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/glightbox/3.3.0/js/glightbox.min.js"></script>
-<script src="js/efectos.js"></script>
+<script src="js/app.js"></script>
 <script src="js/galeria.js"></script>
 </body>
 </html>
